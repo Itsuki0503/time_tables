@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "NextBlogApp",
+  description: "Built to learn Next.js and modern web development.",
+};
+
+type Props = {
+  children: React.ReactNode;
+};
+
+const RootLayout: React.FC<Props> = (props) => {
+  const { children } = props;
+  return (
+    <html lang="ja">
+      <body>
+        <header>
+          <div className="bg-slate-800 text-white font-bold py-2">Header</div>
+        </header>
+        <div>{children}</div>
+      </body>
+    </html>
+  );
+};
+
+export default RootLayout;
