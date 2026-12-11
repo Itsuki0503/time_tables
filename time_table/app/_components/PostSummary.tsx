@@ -10,7 +10,7 @@ const PostSummary: React.FC<Props> = (props) => {
   return (
     <div className="space-y-2 border border-slate-400 p-3">
       <div className="font-semibold">{post.title}</div>
-      <div>{post.content}</div>
+      <div dangerouslySetInnerHTML={{ __html: post.content }} />
     </div>
   );
 };

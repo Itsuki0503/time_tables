@@ -35,7 +35,7 @@ const Page: React.FC = () => {
 
   // 投稿データが取得できたら「投稿記事の一覧」を出力
   return (
-    <main>
+    <main className="mx-auto max-w-2xl px-4 py-8">
       <div className="mb-2 text-2xl font-bold">Main</div>
       <div className="space-y-3">
         {posts.map((post) => (
